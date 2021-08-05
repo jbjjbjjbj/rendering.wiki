@@ -2,7 +2,7 @@
 
 <hr>
 
-Rendered the 2021-08-05, with the scene listed below. From commit 4056de0cfea80e37dac50ce1efaaad6fcb481fb0.
+Rendered 2021-08-05, with the scene listed below. From commit 4056de0cfea80e37dac50ce1efaaad6fcb481fb0.
 
 ![image](https://user-images.githubusercontent.com/16254971/128410936-c852e1b0-335c-432c-9d65-0c84e5a1409b.png)
 
