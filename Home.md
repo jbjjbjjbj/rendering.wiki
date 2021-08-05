@@ -1,5 +1,7 @@
 # Notable rendered images
 
+Use [issue](https://github.com/jbjjbjjbj/rendering/issues/1) for uploading images.
+
 <hr>
 
 Rendered 2021-08-05, with the scene listed below. From commit 4056de0cfea80e37dac50ce1efaaad6fcb481fb0.
